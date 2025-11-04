@@ -1,0 +1,117 @@
+---
+title: "Zhytomyr"
+author: "Formanyuk Alona"
+date: "10/27/2025"
+format:
+  html:
+    embed-resources: true
+editor: source
+---
+
+
+## Question 1 Atomic Types
+  
+
+My object is Zhytomyr City
+ 
+# numeric
+
+temperature <- 6.5
+meters_above_sea_level <- 221
+auto <- 90000
+highest_building <- 76.0
+
+# integer
+
+population <- 263000
+area <- 65 # km²
+shopping_malls <- 5
+
+# logical
+
+has_water <- TRUE
+is_inhabited <- TRUE
+
+# character
+
+name <- "Zhytomyr"
+region <- "Zhytomyr Region"
+category <- "City"
+
+
+## Question 2: Vectors
+
+Numeric vector combining all numeric and integer variables
+
+
+
+vec <- c(temperature, meters_above_sea_level, auto, highest_building,
+         population, area, shopping_malls)
+
+Sequence vector from any number between 10–50 to 100
+
+
+
+vec_seq <- seq(from = 30, to = 100, by = 7)
+
+Logical vector of length 10 with random TRUE/FALSE values
+
+
+
+vec_log <- sample(c(TRUE, FALSE), 10, replace = TRUE)
+
+## Question 3: Matrix
+
+# Create a 3×3 matrix with random numbers between -50 and 50
+
+m <- matrix(sample(-50:50, 9), nrow = 3, ncol = 3)
+
+# Name rows and columns according to theme
+
+rownames(m) <- c("Korbutivka", "Kroshnia", "Polissya")
+colnames(m) <- c("Metric A", "Metric B", "Metric C")
+
+# Calculate row and column averages
+
+row_means <- rowMeans(m)
+col_means <- colMeans(m)
+
+m
+row_means
+col_means
+
+## Question 4: List
+
+my_list <- list(
+  numeric_values = c(temperature, meters_above_sea_level, auto, highest_building),
+  integer_values = c(population, area, shopping_malls),
+  logical_values = c(has_water, is_inhabited),
+  character_values = c(name, region, category),
+  numeric_vector = vec,
+  sequence_vector = vec_seq,
+  logical_vector = vec_log,
+  matrix = m,
+  description = "Zhytomyr is a regional city in northern Ukraine known for its historic architecture and forests."
+)
+## Question 5: Factor
+
+my_factor <- factor(c("Regional", "Historic", "Industrial", "Cultural", "Modern"),
+                    levels = c("Historic", "Cultural", "Modern", "Industrial", "Regional"))
+
+## Question 6: Data Frame
+
+data <- data.frame(
+  name = c("Korbutivka", "Kroshnia", "Smalovka", "Malvianka", "Chaiky"),
+  population = c(35000, 45000, 30000, 40000, 25000),
+  has_metro = c(FALSE, FALSE, FALSE, FALSE, FALSE),
+  district_type = c("Residential", "Residential", "Industrial", "Commercial", "Suburban")
+)
+colnames(data) <- c("District Name", "Population", "Has Metro", "District Type")
+str(data)
+summary(data)
+data$`Population Density` <- data$Population / area
+data
+
+
+```{r}
+# code for solving task
